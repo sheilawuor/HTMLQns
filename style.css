@@ -1,0 +1,31 @@
+body {
+  background-color: aqua;
+  font-size: large;
+}
+.header {
+  color: darkgreen;
+  font-size: x-large;
+  text-align: center;
+  font-weight: bold;
+  font-style: oblique;
+}
+nav ul li {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+.table {
+  border: 10px;
+  width: 50%;
+  margin: auto;
+  color: blue;
+  border-collapse: collapse;
+}
+.main {
+  font-style: italic;
+  text-align: center;
+}
+.footer {
+  text-align: center;
+  font-weight: bold;
+}
